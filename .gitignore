@@ -1,2 +1,8 @@
-# Backup of previous versoin
+# Backup of previous version
 index_v1.html
+
+# macOS
+.DS_Store
+
+# Source video (the web-optimised clips live in assets/video/)
+*.mov
